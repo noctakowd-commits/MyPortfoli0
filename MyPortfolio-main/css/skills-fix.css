@@ -1,0 +1,3 @@
+.skill-card.featured-skill { background: var(--surface); border-color: var(--line); }
+.skill-heading { display: flex; align-items: center; gap: 0.7rem; }
+.category-icon { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border: 1px solid rgba(85, 167, 255, 0.45); border-radius: 0.55rem; color: var(--blue); font-size: 0.82rem; letter-spacing: -0.12em; }
